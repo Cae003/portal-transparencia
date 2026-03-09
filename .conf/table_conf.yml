@@ -1,0 +1,64 @@
+#Modelo de arquivo de configuração de tabelas para a biblioteca batchhelper
+
+#Defina os parâmetros em 2 grandes grupos, "desenv" e "prod"
+
+#Para Oracle o parâmetro database dese ser deixado em branco
+
+desenv:
+     tab_criterios:
+          database:
+          schema: APEX_SEAUD_BIND
+          table: AP_CRITERIO 
+
+     tab_prompts:
+          database:
+          schema: APEX_SEAUD_BIND
+          table: AP_PROMPT 
+
+     tab_tipo_doc:
+          database: 
+          schema: APEX_SEAUD_BIND
+          table: AP_TIPO_DOCUMENTO
+          
+     tab_engine:
+          database: 
+          schema: APEX_SEAUD_BIND
+          table: AP_ENGINE_IA
+
+     tab_estr_prompt:
+          database: 
+          schema: APEX_SEAUD_BIND
+          table: AP_ESTRUTURA_PROMPT
+
+     tab_auditoria:
+          database: 
+          schema: APEX_SEAUD_BIND
+          table: AP_AUDITORIA
+
+     tab_avaliacao:
+          database: 
+          schema: APEX_SEAUD_BIND
+          table: AP_AVALIACAO
+
+prod:
+     tab_criterios:
+          database: 
+          schema: 
+          table: 
+
+     tab_prompts:
+          database: 
+          schema: 
+          table: 
+
+     tab_tipo_doc:
+          database: 
+          schema: 
+          table: 
+
+     tab_engine:
+          database: 
+          schema: 
+          table: 
+
+

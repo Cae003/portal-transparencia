@@ -1,0 +1,1 @@
+SELECT count(*) qtd_itens FROM {tabela} WHERE resposta = :valor

@@ -1,0 +1,18 @@
+SELECT nome_criterio, total_respostas
+FROM (
+    SELECT c.NOME AS nome_criterio,
+           COUNT(*) AS total_respostas
+    FROM APEX_SEAUD_BIND.AP_AVALIACAO a
+    JOIN APEX_SEAUD_BIND.AP_PROMPT p ON a.ID_PROMPT = p.ID
+    JOIN APEX_SEAUD_BIND.AP_CRITERIO c ON p.ID_CRITERIO = c.ID
+    WHERE a.RESPOSTA = :resposta
+    GROUP BY c.ID, c.NOME
+)
+WHERE total_respostas = (
+    SELECT MAX(COUNT(*))
+    FROM APEX_SEAUD_BIND.AP_AVALIACAO a
+    JOIN APEX_SEAUD_BIND.AP_PROMPT p ON a.ID_PROMPT = p.ID
+    JOIN APEX_SEAUD_BIND.AP_CRITERIO c ON p.ID_CRITERIO = c.ID
+    WHERE a.RESPOSTA = :resposta
+    GROUP BY c.ID
+)

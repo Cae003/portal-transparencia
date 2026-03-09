@@ -1,0 +1,1 @@
+select * from APEX_SEAUD_BIND.AP_ENGINE_IA where ID = :engine_usada

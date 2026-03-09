@@ -1,0 +1,1 @@
+select * from APEX_SEAUD_BIND.AP_ESTRUTURA_PROMPT where ID = 21

@@ -1,0 +1,1 @@
+select * from APEX_SEAUD_BIND.AP_AUDITORIA where id = :num_aud

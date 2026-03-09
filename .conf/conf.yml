@@ -1,0 +1,35 @@
+#Modelo de arquivo de configuração conexões para aplicações python
+
+#Defina os parâmetros em 2 grandes grupos, "desenv" e "prod"
+#Nunca defina aqui as senhas de produção
+
+desenv:
+     #exemplo de parâmetros para SQL Server
+     conn_sql_server:
+          conn_type: mssql
+          driver:  ODBC Driver 17 for SQL Server #ODBC Driver 17 for SQL Server # SQL Server Native Client 11.0
+          servername:
+          # database: #parametro opcional
+          # não especificar user - usar AD
+          # não especificar password - usar AD
+
+
+     #exemplo de parâmetros para Oracle
+     conn_oracle:
+          conn_type: oracle
+          servername: exa-app-des-1-scan
+          servicename: desenvol.tcu.gov.br
+          user: KRAMERS
+          #password: teste
+
+
+prod:
+     #exemplo de parâmetros para SQL Server
+     conn_sql_server:
+          conn_type: mssql
+          driver: ODBC Driver 17 for SQL Server #driver usado na imagem padrão
+          servername: 
+          user: 
+          #database: #parâmetro opcional 
+          #Não defina aqui a senha de produção
+

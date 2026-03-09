@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Relatório de Auditoria do Portal da Transparência</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .logo {
+            max-width: 150px;
+            height: auto;
+        }
+        .section-title {
+            font-size: 1.5em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+        .subsection-title {
+            font-size: 1.2em;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        .item {
+            margin-bottom: 10px;
+        }
+        .table-container {
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+
+    <style>
+        /* Estilos do rodapé */
+        @page {
+            /* Tamanho da margem da página */
+            margin: 1cm;
+            
+            /* Define o "frame" para o rodapé */
+            @frame footer {
+                -pdf-frame-content: footer-content;
+                bottom: 0cm;
+                margin-left: 1cm;
+                margin-right: 1cm;
+                height: 1cm;
+            }
+        }
+        
+        /* Estilo do conteúdo do rodapé */
+        #footer-content {
+            text-align: center;
+            font-size: 10px;
+            color: #555;
+        }
+
+        /* Estilo do conteúdo principal do documento */
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="template-relatorio/tcu-logo.png" alt="TCU Logo" class="logo">
+        <h1>BIND - Auditoria Automatizada do Portal da Transparência do TCU</h1>
+    </div>

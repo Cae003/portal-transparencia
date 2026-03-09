@@ -1,0 +1,14 @@
+Gerar um script completo em Python, utilizando LangChain, que: lê um PDF, extrai o texto, divide em chunks (por parágrafo), gera embeddings com OpenAI e 
+armazena tudo em um banco vetorial FAISS.
+
+Crie um script Python que use a biblioteca LangChain para processar um arquivo PDF. O fluxo deve seguir os seguintes passos:
+1) Carregar o conteúdo do PDF utilizando PyPDFLoader da LangChain.
+2) Dividir o conteúdo em chunks por parágrafo, usando RecursiveCharacterTextSplitter com separators=["\n\n", "\n", ".", " "], 
+chunk_size=1000 e chunk_overlap=100.
+3) Gerar embeddings dos chunks utilizando OpenAIEmbeddings (assumindo que a chave da API está disponível na variável de ambiente OPENAI_API_KEY).
+4) Armazenar os embeddings no banco de dados vetorial FAISS (FAISS.from_documents).
+5) Salvar o índice localmente com vectorstore.save_local("meu_indice_vetorial").
+6) Inclua também uma função extra para fazer consultas de similaridade ao índice (similarity_search) com entrada de texto e retorno dos top 3 
+chunks mais semelhantes.
+
+O código deve estar completo, com todas as importações necessárias e instruções para uso e documentado.
