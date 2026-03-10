@@ -1,5 +1,21 @@
 # portal-transparencia
 
+## Observação sobre dependências institucionais
+
+Este projeto utiliza a biblioteca **DataHelper**, uma ferramenta interna utilizada no Tribunal de Contas da União (TCU) para abstração de acesso a dados e integração com bancos institucionais.
+
+Por se tratar de uma biblioteca de uso restrito, ela **não está incluída neste repositório**. Portanto, o projeto não poderá ser executado integralmente sem essa dependência.
+
+O objetivo desta versão pública é demonstrar a arquitetura da solução, incluindo:
+
+* processamento de documentos PDF
+* geração de embeddings
+* indexação vetorial com FAISS
+* recuperação de contexto
+* análise utilizando Large Language Models (LLMs)
+
+Todos os dados institucionais, credenciais e documentos confidenciais foram removidos.
+
 ### 1) Criação do arquivo portal-transparencia.properties
 Para que o projeto funcione corretamente, é necessário criar um arquivo chamado portal-transparencia.properties. Esse arquivo contém configurações essenciais, como o caminho do Oracle Instant Client, o ambiente de execução e chaves de API.
 
